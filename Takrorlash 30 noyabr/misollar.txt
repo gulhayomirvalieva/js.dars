@@ -1,0 +1,319 @@
+// 1 - misol
+
+// Berilgan massivdagi eng katta qiymatga ega bo'lgan elementni ekranga chiqaruvchi dastur yozing
+
+const numbers = [6, 51, 7, 63, 37, 254, 125, 12];
+
+
+
+// 2 - misol
+
+Ternary operatoridan foydalanib mijozni do'konga a'zo ekanligini tekshiring. Bunda agar mijoz do'kon a'zosi bo'lsa unga beriluvchi chegirma 20% aks holda 5% bo'lishi kerak.
+
+
+
+// 3 - misol
+
+let isOpen = false;
+// !!isOpen  ning qiymati qanday bo'ladi?
+
+
+// 4 - misol
+
+// Quyidagi kod ishlatilsa, Console ga nima chiqariladi?
+let a;
+let b = null;
+let c = undefined;
+let d = 4;
+let e = 'five';
+
+let f = a || b || c || d || e;
+console.log(f);
+
+
+
+// 5 - misol
+
+// Soat 6 dan 12 gacha bo'lsa, Console'ga "Xayrli tong";
+// Soat 12 dan kechki 18 gacha bo'lsa, Xayrli kun;
+// Aks xolda, "Xayrli kech" chiqarilsin
+
+
+// 6 - misol
+
+Ikkita sondan kattasini chiqarib beradigan funksiya yozing.
+
+
+// 7 - misol
+
+Agar rasmni widthi height dan katta bo'lsa true qaytarsin, aks holda false.
+
+
+
+// 8 - misol
+
+1 dan 100 gacha bo'lgan tub sonlarni chiqarib beruvchi funksiya yozing
+
+
+
+// 9 - misol
+
+// natija nima chiqadi
+// console.log(5 / 'hello');
+// console.log(5 * '10' + "Infinity");
+// console.log(5 + 'Infinity');
+// console.log(5 / 0);
+// console.log(0 / 5);
+
+
+// 10 - misol
+
+Array ichidagi ismlarning oxiriga bek qo'shimchasini qo'shing. va console ga chiqaring
+
+const ismlar = ['Abror', 'Sarvar', 'Kamron']
+
+
+
+// 11 - misol
+
+const ismlar = ['abror', 'sardor', 'sarvar', 'kamron']
+
+Array ichidagi ismlarni birinchi harfini kattaga harfga aylantirib, yangi array hosil qiling.
+
+
+
+
+
+// 12 - misol
+
+// ushbu arraydagi stringni indexni toping
+
+const myArray = [[false, true], [1, 2], 99, "yaxshi"];
+
+
+
+// 13 - misol
+
+// Array ichidagi faqat arraylarni elementlarini ajratib oling.
+// Kutilayotgan natija: [1, 2, 3, 4, 5, 6]
+
+const data = [[1, 2, 3], 'qizil', [4, 5, 6], true, false]
+
+
+
+// 14 - misol
+
+// Array ichidagi
+// [null, 0, "", false, undefined, NaN]
+// qiymatlarini ajratib oladigan code yozing.
+
+const checkData = [null, "false", 0, 99, false, undefined, "", NaN, "0"];
+
+
+
+
+// 15 - misol
+
+// Berilgan qiymat: 'samarqand'
+// Kutilayotgan qiymat: 'dnaqramas' => elementlarni teskari qilib beradigan code yozing.
+
+
+// 16 - misol
+
+// Prompdan kiritilgan istalgan so'zlarni, misol uchun.
+// Kiritiladi: "AsSalomu AlAyKUM YaxShimisiz" so'zi kiritilgan bo'lsa, Uni:
+// Javob: "aSSALOMU aLAYKUM yAXSHIMIZ" ko'rinishida qaytaring.
+
+
+// 17 - misol
+
+// Arraydagi Natural raqamlarni yig'indisini topadigan code yozing.
+
+const numbers = [-1, 87, 4, 3.1, -5.5, Infinity, 0, 0.9]
+
+// checking number is natural number
+// (n >= 0.0) && (Math.floor(n) === n) && n !== Infinity
+
+
+
+
+// 18 - misol
+
+// Promptdan kiritilgan stringlar ichidagi "a" harfi necha marta ishtirok etganini aniqlaydigan code yozing.
+// "Qalesiz yaxshimisiz ? Yaxshimi ishlar ?" - nechta "a" harfi qatnashganini toping
+
+
+
+// 19 - misol
+
+// Berilgan: [21.1, "Roziya", "array", ["I am array"], null, true, 214]
+// array berilgan. uni:
+// Natija: ["number", "string", "string", "object", "object", "boolean", "number"]
+// ko'rinishida qaytaring.
+
+
+
+
+// 20 - misol
+
+// Kiritlgan text ni nechta elementdan iboratligini aniqlovchi code yozing. length dan "FOYDALANMANG".
+
+const word = 'Uzbekistan'
+
+
+
+// 21 - misol
+
+// Arrayning berilgan: [1, 2, 3, 4, 5] uning ichidagi elementlariga o'z index(position) raqamini qo'shib yangi array hosil qiling.
+// Natija: [1, 3, 5, 7, 9] bo'lsin.
+
+
+// 22 - misol
+
+// functionga array kiritsak u array ichidagi raqamlarni teskari ishorasiga aylantirib bersin.
+// [1, 2, 3, 4, 5] => [-1, -2, -3, -4, -5]
+// [1. -2, 3, -4, 5] => [-1, 2, -3, 4, -5]
+
+
+// 1 - misol
+
+// 1 dan 100 gacha bo'lgan har bir raqamni yangi satrda chop etadigan qisqa dastur yozing. 
+
+// 3 ning har bir karrali uchun raqam o'rniga "Algo" ni chop eting. 
+
+// 5 ning har bir ko'paytmasi uchun raqam o'rniga "Ritm" ni chop eting. 
+
+// 3 va 5 ga karrali raqamlar uchun raqam o'rniga "AlgoRitm" ni chop eting.
+
+
+// 1 - misol
+
+Ikkita sondan kattasini chiqarib beradigan funksiya yozing.
+
+// 2 - misol
+
+const ismlar = ["xojiakbar", "g'ofurjon", "murodil", "hayotbek"]
+
+
+
+Array ichidagi ismlarni birinchi harfini katta harfga aylantirib, yangi array hosil qiling.
+
+
+// 3 - misol
+
+// Kiritlgan text ni nechta elementdan iboratligini aniqlovchi funksiya yozing. length dan "FOYDALANMANG".
+
+function findLength(text) {
+  // code
+}
+
+console.log(findLength('Hello'))  => 5
+console.log(findLength('Welcome to Namangan'))  => 19
+
+
+
+// 4 - misol
+
+// Berilgan massivdagi eng katta va eng kichik qiymatga ega bo'lgan sonni ekranga chiqaruvchi funksiya yozing.
+(javascriptda: array sort method, Math.min va Math.max ishlatmang)
+(python: min va max ishlatmang)
+
+const numbers = [6, 51, 7, 63, 37, 254, 125, 12];
+
+// 5 - misol
+
+// Raqamni palindrom ekanligini tekshirish: Berilgan raqam palindrom ekanligini aniqlovchi funksiyani yozing (masalan, 121 - palindrom, 123 - emas).
+
+function isPalindromeNumber(num) {  
+
+}
+
+isPalindromeNumber((121)) //Palindrom
+isPalindromeNumber((123)) //Palindrom emas
+
+// 6 - misol
+
+// Arraydagi Natural raqamlarni yig'indisini topadigan code yozing.
+// izoh: 0 dan katta butun sonlar - natural sonlar hisoblanadi.
+
+const numbers = [-1, 87, 4, 3.1, -5.5, Infinity, 0, 0.9]
+
+
+// 7 - misol
+
+// Berilgan string ichidan katta harflarning indeksini aniqlab, ularni array ko'rinishida qaytaring.
+
+// Misollar
+
+"HAckAtHon" ==> [0, 1, 4, 6]
+"HeLLo WoRlD" ==> [0, 2, 3, 6, 8, 10]
+
+
+// 8 - misol
+
+// 100 - 999 gacha oraliqdagi sonlarni so'zlarda ifodalovchi dastur tuzilsin.
+
+Misol:
+
+124 ==> bir yuz yigirma to'rt
+705 ==> yetti yuz besh
+
+
+// 9 - misol
+
+// n soni berilgan agar n soni 3 ning darajasi bo'lsa consolega n soni 3 ning nechanchi darajasi ekanini chiqarsin, aks xolda "3 ning darajasi emas" degan yozuv chiqarsin!
+
+Masalan, n=27:  27 soni 3 ning 3 - darajasi
+Masalan, n=39:  39 soni 3 ning darajasi emas
+
+
+// 10 - misol
+
+// Stringda ko'p takrorlangan harf: Berilgan stringda eng ko'p takrorlangan harfni va uning takrorlanish sonini topadigan funksiyani yozing.
+
+function mostFrequentCharacter(str) {
+
+}
+
+Kirish: “hello world “
+Chiqish: { maxChar: 'l', maxCount: 3 }  
+
+
+mostFrequentCharacter("hello world")); // { maxChar: 'l', maxCount: 3 }
+
+mostFrequentCharacter("javascript")); // { maxChar: 'a', maxCount: 2 }
+
+mostFrequentCharacter("aabbbcccc")); // { maxChar: 'c', maxCount: 4 }
+
+
+// 11 - misol
+
+// Array ichidagi faqat arraylarni elementlarini ajratib olib beradigan funksiya yozing.
+
+
+// Beriladigan array: [[1, 2, 3], 'qizil', [4, 5, 6], true, false]
+// Kutilayotgan natija: [1, 2, 3, 4, 5, 6]
+
+// Beriladigan array: [null, [15, 78], [10], true, NaN, {name: 'Anvar'}, [0, 1]]
+// Kutilayotgan natija: [15, 78, 10, 0, 1]
+
+
+
+// 12 - misol
+
+// Raqamlar massivini oladigan va sonlar yig‘indisini qaytaruvchi funksiya yozing. Raqamlar manfiy yoki butun bo'lmagan bo'lishi mumkin. Agar massivda hech qanday raqam bo'lmasa, siz 0 ni qaytarishingiz kerak.
+
+function sum (numbers) {
+  return 0
+}
+
+Misollar:
+
+  Kirish: [1, 5.2, 4, 0, -1] 
+  Chiqish: 9.2 
+
+  Kirish: []
+  Chiqish: 0 
+
+  Kirish: [-2.398] 
+  Chiqish: -2.398

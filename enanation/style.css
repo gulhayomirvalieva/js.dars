@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #222;
+  overflow: hidden;
+}
+
+.scene {
+  width: 200px;
+  height: 200px;
+  perspective: 600px;
+}
+
+.scene .cube {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: rotateCube 10s infinite linear;
+}
+
+.face {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background-color: crimson;
+  border: 3px solid #fff;
+  box-shadow: inset 0 0 50px #887d7ded;
+}
+
+.cube .front {
+  transform: translateZ(100px);
+}
+.cube .back {
+  transform: rotateY(180deg) translateZ(100px);
+}
+
+.cube .right {
+  transform: rotateY(90deg) translateZ(100px);
+}
+
+.cube .left {
+  transform: rotateY(-90deg) translateZ(100px);
+}
+
+.cube .top {
+  transform: rotateX(90deg) translateZ(100px);
+}
+
+.cube .bottom {
+  transform: rotateX(-90deg) translateZ(100px);
+}
+
+@keyframes rotateCube {
+  from {
+    transform: rotateX(0);
+    transform: rotateY(0);
+  }
+  to {
+    transform: rotateX(360deg);
+    transform: rotateY(360deg);
+  }
+}
+
+.boll {
+  width: 200px;
+  height: 200px;
+  border: solid 0;
+  border-radius: 50%;
+  margin-left: 200px;
+  position:relative;
+  animation: bounce 4s infinite;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    top: -300px;
+    background: blue;
+    transform: rotateX(0);
+    transform: rotateY(0);
+  }
+  50% {
+    top: 300px;
+    bottom: 0;
+    background: red;
+    transform: rotateX(360deg);
+    transform: right rotateY(360deg);
+  }
+}
+/* body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  min-height: 100vh;
+}
+.albom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px 1fr));
+  gap: 15px;
+  width: 90%;
+  min-width: 1200px;
+}
+.image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #898484c9;
+  transition: transform 0.4s;
+}
+.image-container img {
+  width: 400px;
+  height: auto;
+  display: block;
+  transition: transform 0.4s, opacity 0.4s;
+}
+.image-container:hover {
+  transform: scale(1.05);
+}
+.image-container:hover img {
+  transform: scale(1.1);
+  opacity: 0.9;
+} */

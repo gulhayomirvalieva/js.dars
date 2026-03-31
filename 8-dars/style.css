@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.div {
+    width: 500px;
+    height: 250px;
+    border-bottom: solid 4px black;
+    border-bottom: solid 4px black;
+    border-: solid 4px black;
+    border-top: solid 4px black;
+    justify-content: center;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMM Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SMM Assistant</h1>
+    <p>Bu yerda Telegram bot orqali foydalanuvchilarni boshqaring</p>
+    <button id="sendMessage">Test Xabar Yuborish</button>
+    <div id="response"></div>
+  </div>
+<form id="feedbackForm">
+  <label for="feedback">Fikr yoki savol yozing:</label><br>
+  <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Yozing..."></textarea><br>
+  <button type="submit">Yuborish</button>
+</form>
+<div id="response"></div>
+
+  <script src="bot.js"></script>
+</body>
+</html>
